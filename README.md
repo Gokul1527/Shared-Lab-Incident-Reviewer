@@ -1,4 +1,4 @@
-# 🛡️ ENG-02: Shared Lab Incident Reviewer
+# Shared Lab Incident Reviewer
 
 ### Explainable Access Control & Anomaly Monitor for Shared Campus Computing Labs
 
